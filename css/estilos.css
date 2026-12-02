@@ -54,8 +54,8 @@ a:active {
 }
 
 .cabecera .lema {
-  color: #ffffff;
-  background-color: rgba(0, 0, 0, 0.15);
+  color: gold;
+  background-color: ghostwhite;
   padding: 4px 14px;
   font-size: 0.8rem;
   font-weight: bold;
@@ -118,7 +118,7 @@ a:active {
 /* Tipo de post: Texto, Foto, Cita, Enlace, Diálogo, Vídeo, Música */
 .tipo {
   background-color: #2124a8;
-  color: #ffffff;
+  color: gold;
   font-size: 0.7rem;
   font-weight: bold;
   padding: 3px 10px;
