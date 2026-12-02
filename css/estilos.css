@@ -93,14 +93,14 @@ a:active {
 .post {
   background-color: #ffffff;
   border: 1px solid #000000;
-  border-bottom: 4px solid #000000;
+  border-bottom: 4px solid gold;
   padding: 24px;
   margin-bottom: 30px;
 }
 
 /* Al pasar el ratón, la línea inferior se pinta del color de los enlaces */
 .post:hover {
-  border-bottom-color: #0881f3;
+  border-bottom-color: gold;
 }
 
 /* Autor del post */
@@ -184,7 +184,7 @@ a:active {
    ========================================================================== */
 
 .post blockquote {
-  border-left: 4px solid #1e84e4;
+  border-left: 4px solid gold;
   padding: 10px 20px;
   margin-bottom: 12px;
   font-size: 1.15rem;
@@ -206,7 +206,7 @@ a:active {
 /* Diálogo: cada intervención en un párrafo; el nombre, en <strong> */
 .dialogo p {
   padding-left: 12px;
-  border-left: 2px solid #0055ff;
+  border-left: 2px solid gold;
   margin-bottom: 8px;
 }
 
@@ -220,7 +220,7 @@ a:active {
    ========================================================================== */
 
 .post-pie {
-  border-top: 1px solid #000000;
+  border-top: 1px solid gold;
   padding-top: 12px;
   margin-top: 4px;
   color: #000000;
@@ -247,4 +247,18 @@ a:active {
 .pie a:link,
 .pie a:visited {
   color: #0400ff;
+}
+.compartir {
+  background-color: #ffffff;
+  border-bottom: 1px solid gold;
+  color: blue;
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 16px 20px;
+}
+
+.compartir a {
+  font-weight: bold;
+  border: 1px solid gold;
+  padding: 4px 10px;
 }
